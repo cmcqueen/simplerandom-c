@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.20)
 project("simplerandom"
 LANGUAGES C
 DESCRIPTION "Simple pseudo-random number generators library"
-VERSION 0.14.0)
+VERSION 1.0.0)
 
 include(GNUInstallDirs)
 include(CTest)

@@ -8,8 +8,6 @@ include(GNUInstallDirs)
 include(CTest)
 include(CMakePackageConfigHelpers)
 
-option(WITH_CXXTEST "Build cxxtest unit tests (requires cxxtest)" OFF)
-
 set(simplerandom_sources
     simplerandom.c
     simplerandom-discard.c

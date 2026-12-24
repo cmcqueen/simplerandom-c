@@ -115,13 +115,9 @@ Example build commands:
     cmake ..
     cmake --build .
 
-To run very basic unit tests:
+To run the unit tests:
 
     ctest
-
-Optional cxxtest unit tests are provided. To run these, configure with:
-
-    cmake -DWITH_CXXTEST=ON ..
 
 To install:
 

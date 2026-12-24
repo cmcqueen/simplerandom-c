@@ -104,28 +104,35 @@ include:
 
     #define __STDC_CONSTANT_MACROS
 
-### Build and Install for Unix
+### Build and Install
 
-For Unix-style platforms the library can be built via autotools in the
-normal method. E.g.:
+The library can be built using CMake, on Linux and Windows.
 
-    ./configure
-    make
-    sudo make install
+Example build commands:
+
+    mkdir build
+    cd build
+    cmake ..
+    cmake --build .
 
 To run very basic unit tests:
 
-    make check
+    ctest
 
-Optional cxxtest unit tests are provided. To run these:
+Optional cxxtest unit tests are provided. To run these, configure with:
 
-    ./configure --with-cxxteset
-    make check
+    cmake -DWITH_CXXTEST=ON ..
 
-### Build and Install for Other Platforms
+To install:
 
-For other platforms, it should not be difficult to add the source files
-to a project.
+    sudo cmake --install .
+
+On Windows, the build produces a DLL. On Linux, a dynamic library is
+built by default.
+
+On Linux, `pkg-config` is supported. CMake `find_package(simplerandom)`
+can also be used to locate the installed library, which provides the
+`simplerandom::simplerandom` target.
 
 ### Include File
 
